@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr-be">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Handlee&family=Momo+Signature&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap" rel="stylesheet">
+</head>
+
+<body>    
+    <main>
+        <section class="register-header-register">
+            <div class="container1">
+                <h1>Bienvenue !</h1>
+                <p>Nous sommes ravis de faire votre connaissance.<br>
+                Veuiller créer votre compte.</p>
+                <a href="login.html" class="cta">SE CONNECTER</a>
+            </div>
+        </section>
+
+        <section class="register-main-create">
+            <div class="container2">
+                <h1>Créer votre compte</h1>
+                    <div class="grid-logos">
+                        <img src="assets/logo-facebook.png" alt="Logo Facebbok" class="grid-logo">
+                        <img src="assets/logo-google.jpg" alt="Logo Google" class="grid-logo">
+                        <img src="assets/Logo-ld.jpg" alt="Logo Linkedin" class="grid-logo">
+                    </div>
+                <p>Ou remplissez notre formulaire :</p>
+                <form action="" method="get">
+                    <div class="form-name-email-pwd">
+                        <div class="form-column">
+                            <label for="name">Nom</label>
+                                <input type="text" id="name" name="name" placeholder="Dupont" required autofocus>
+                        </div>
+                        <div class="form-column">
+                                <label for="firstname">Prénom</label>
+                                    <input type="text" id="firstname" name="firstname" placeholder="Jean" required>
+                        </div>
+                        <div class="form-column">
+                            <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" placeholder="exemple@form.be" required>
+                        </div>
+                        <div class="form-column">
+                            <label for="password">Mot de passe</label>
+                                <input type="password" id="password" name="password" placeholder="gTh8§75&" minlength="8" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="cta">CRÉER VOTRE COMPTE</button>
+                    <a href="login.html" class="mobile-only2">Déjà un compte ?</a>
+                </form>
+            </div>
+
+        </section>
+    </main>
+</body>
+</html>

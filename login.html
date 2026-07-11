@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr-be">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Handlee&family=Momo+Signature&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap" rel="stylesheet">
+</head>
+
+<body>  
+    <main>
+        <section class="login-header-create">
+            <div class="container1">
+            <h1>Vous revoilà !</h1>
+            <p>C'est chouette de vous revoir.<br>
+            Je vous en prie, connectez-vous.</p>
+            <a href="register.html" class="cta">CREER UN COMPTE</a>
+        </div>
+        </section>
+
+        <section class="login-main-log">
+            <div class="container2">
+                <h1>Vous connecter</h1>
+                    <div class="grid-logos">
+                        <img src="assets/logo-facebook.png" alt="Logo Facebbok" class="grid-logo">
+                        <img src="assets/logo-google.jpg" alt="Logo Google" class="grid-logo">
+                        <img src="assets/Logo-ld.jpg" alt="Logo Linkedin" class="grid-logo">
+                    </div>
+                <p>Ou connectez-vous via votre compte :</p>
+                <form action="" method="get">
+                    <div class="form-name-email-pwd">
+                        <div class="form-column">
+                            <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" placeholder="exemple@form.be">
+                        </div>
+                        <div class="form-column">
+                            <label for="password">Mot de passe</label>
+                                <input type="password" id="password" name="password" placeholder="gTh8§75&" minlength="8" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="cta">SE CONNECTER</button>
+                    <a href="register.html" class="mobile-only">Pas de compte ?</a>
+                </form>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

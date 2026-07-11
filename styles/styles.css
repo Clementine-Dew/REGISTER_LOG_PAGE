@@ -1,0 +1,206 @@
+* {
+    margin:0;
+}
+
+html, body {
+    height: 100%;
+}
+
+main {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+*:not(h1) {
+    font-family: "Dosis", cursive;
+    font-style: normal;
+    font-weight: 500;
+}
+
+.cta {
+    display: flex;
+    border: 1px solid #f5f5f5;
+    border-radius: 90px;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    background-color: #067674;
+    color: #f5f5f5;
+    margin-top: 30px;
+}
+
+#id {
+    display:inline-block;
+}
+
+form {
+    display:flex;
+    flex-direction:column;
+    width: 100%;    
+}
+
+.form-column {
+    display:flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+a {
+    text-align: center;
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+
+}
+
+h1 {
+  font-family: "Momo Signature", cursive;
+  font-weight: 400;
+  font-style: normal;
+  margin-bottom: 30px;
+}
+.register-header-register {
+    background-color: #067674;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+}
+
+.register-main-create {
+    flex:2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#f5f5f5;
+    min-height: 100vh;
+}
+
+.login-header-create {
+    background-color: #067674;
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.login-main-log {
+    display: flex;
+    flex: 2;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color:#f5f5f5;
+}
+
+.container1  {
+    color: #f5f5f5;
+}
+
+.container1 h1 {
+    color: #ffffff;
+}
+
+.container2 h1 {
+    color:#067674;
+}
+
+.container2 p {
+    color:rgba(0, 0, 0, 0.493);
+}
+
+.container1, 
+.container2 {
+    max-width: 400px;
+    width: 90%;
+    margin: auto;
+}
+
+.mobile-only,
+.mobile-only2 {
+    display:none;
+}
+
+@media screen and (max-width: 768px) {
+    main {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .register-header-register {
+        display: none;
+    }
+
+    .register-main-create {
+        flex: none;
+        width: 100%;
+    }
+
+    .login-header-create {
+        display: none;
+    }
+
+    .login-main-log {
+        flex: none;
+        width: 100%;
+    }
+
+    .mobile-only {
+        display:flex;
+        text-align: center;
+        margin-top: 15px;
+        margin-bottom: 15px;
+        color:#066967;
+        text-decoration:underline;
+    }
+
+    .mobile-only2 {
+        display: flex;
+        text-align: center;
+        margin-top: 15px;
+        margin-bottom: 15px;
+        color:#066967;
+        text-decoration: underline;
+    }
+}
+
+label {
+    color: #066967;
+    text-align: left;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    font-size: 1.1em;
+    border: 1px solid #f5f5f5
+}
+
+input:focus {
+    border: 1px dashed #066967;
+    outline:none;
+    box-shadow: 10px 10px 20px #066967;
+}
+
+.grid-logos {
+    display: grid;
+    grid-template-columns : 1fr 1fr 1fr;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.grid-logo {
+    display:grid;
+    position:relative;
+    height: 30px;
+    opacity: 50%;
+}
+
